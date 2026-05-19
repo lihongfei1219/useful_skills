@@ -1,0 +1,7 @@
+interface:
+  display_name: "Code To Figure"
+  short_description: "Turn code into academic figure prompts."
+  default_prompt: "Use $code-to-figure to analyze my code and generate academic model-figure prompts."
+
+policy:
+  allow_implicit_invocation: true
