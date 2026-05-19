@@ -12,6 +12,7 @@ Treat reference figures as provided when the conversation contains any of:
 
 When detected, user-provided reference figures become the highest-priority visual style source.
 Use `figure_style_extraction.md` to extract visual grammar from the provided figures.
+Use `reference_style_transfer.md` to map that visual grammar onto the user's actual model.
 
 ## What To Extract
 
@@ -48,6 +49,8 @@ Maintain this source-of-truth split:
 - Reference figures control visual style.
 - Code controls architecture content.
 - User innovation text controls highlighted contributions.
+
+Do not treat reference figures as simple style keywords. Treat them as structured visual grammar sources that must be mapped onto the user's model.
 
 ## Internal Use Only
 

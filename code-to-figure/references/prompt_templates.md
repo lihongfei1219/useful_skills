@@ -40,6 +40,8 @@ Append this idea inside `English prompt` when the user provides reference figure
 
 ```text
 Use the provided reference figures only as high-level visual style references. Borrow their layout rhythm, module grouping, color palette, arrow style, highlighted regions, and label density, but do not copy their exact structure, text labels, icons, equations, examples, or paper-specific content. Adapt the visual grammar to the actual model architecture extracted from the user's code.
+
+Map the reference main flow to the user's model pipeline, the reference auxiliary branch to the user's prompt/click/guidance branch, the reference highlighted region to the user's innovation module, and the reference repeated components to compressed grouped stages. Borrow visual grammar, not method content.
 ```
 
 ## Current Field Style Addition

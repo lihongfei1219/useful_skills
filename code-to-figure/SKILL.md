@@ -38,6 +38,7 @@ allowed-tools: Read Grep Glob WebSearch WebFetch
 
 5. Analyze reference figures when provided:
    - Extract high-level visual grammar only: panel structure, layout direction, spacing, inset style, color palette, arrow language, label density, module grouping, and emphasis style.
+   - Use `references/reference_style_transfer.md` to internally map the reference figure grammar onto the user's actual model structure.
    - Do not copy the exact composition, wording, or branding of a reference figure.
    - Use reference figures to improve visual presentation, not to invent unsupported model behavior.
    - Enforce this source-of-truth split: reference figures control visual style; code controls architecture content; user innovation text controls highlighted contributions.
@@ -133,6 +134,7 @@ Use concrete visual instructions:
 - Read `references/figure_styles.md` when the user requests a specific academic style or field style.
 - Read `references/recent_paper_patterns.md` when the user wants a top journal/top conference visual style, or when a first attempt looks too generic.
 - Read `references/reference_image_guidelines.md` when the user provides example figures or screenshots to borrow layout and styling cues from.
+- Read `references/reference_style_transfer.md` when user-provided reference figures should guide the visual style.
 - Read `references/dynamic_style_discovery.md` before borrowing field-specific top-tier visual style only when the user does not provide reference images, or when the user explicitly asks to combine references with current field trends.
 - Read `references/figure_style_extraction.md` when using recent papers or reference figures to derive visual grammar.
 - Read `references/repetition_control.md` when the figure risks becoming visually repetitive, crowded, or template-like.
