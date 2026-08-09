@@ -1,0 +1,7 @@
+interface:
+  display_name: "Figure to SVG"
+  short_description: "High-fidelity editable SVG reconstruction"
+  default_prompt: "Use $figure-to-svg to reconstruct the attached reference figure as a measured, editable native SVG with preview and visual comparisons."
+
+policy:
+  allow_implicit_invocation: false
