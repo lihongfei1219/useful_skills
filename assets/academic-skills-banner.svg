@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Academic Skills</title>
+  <desc id="desc">Reusable AI agent workflows for academic research, figures, and publication.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D1D"/>
+      <stop offset="0.5" stop-color="#17224A"/>
+      <stop offset="1" stop-color="#102E3E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B7CFF"/>
+      <stop offset="1" stop-color="#4FD1C5"/>
+    </linearGradient>
+    <radialGradient id="violetGlow" cx="0.2" cy="0.25" r="0.75">
+      <stop offset="0" stop-color="#7567FF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#7567FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tealGlow" cx="0.85" cy="0.7" r="0.6">
+      <stop offset="0" stop-color="#26C6B7" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#26C6B7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#DCE7FF" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#02040B" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#violetGlow)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#tealGlow)"/>
+
+  <g aria-hidden="true" opacity="0.85">
+    <circle cx="1118" cy="52" r="5" fill="#4FD1C5"/>
+    <circle cx="1087" cy="52" r="5" fill="#8B7CFF"/>
+    <circle cx="1056" cy="52" r="5" fill="#F4B860"/>
+  </g>
+
+  <g id="brand-copy" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g transform="translate(70 63)">
+      <rect width="244" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <circle cx="19" cy="17" r="5" fill="#4FD1C5"/>
+      <text x="34" y="22" fill="#DDE8FF" font-size="13" font-weight="600" letter-spacing="1.4">OPEN ACADEMIC WORKFLOWS</text>
+    </g>
+    <text x="68" y="176" fill="#FFFFFF" font-size="58" font-weight="750" letter-spacing="-1.5">Academic Skills</text>
+    <rect x="70" y="197" width="424" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="70" y="244" fill="#C7D4EF" font-size="20" font-weight="450">Reusable AI agent workflows for research,</text>
+    <text x="70" y="274" fill="#C7D4EF" font-size="20" font-weight="450">scientific figures, and publication.</text>
+    <text x="70" y="316" fill="#8495B7" font-size="13" font-weight="500" letter-spacing="1.1">RESEARCH  ·  FIGURES  ·  WRITING  ·  VERIFICATION</text>
+  </g>
+
+  <g id="workflow-card" transform="translate(710 54)" filter="url(#softShadow)" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect width="418" height="252" rx="24" fill="#FFFFFF" fill-opacity="0.075" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="28" y="39" fill="#AFC0DF" font-size="12" font-weight="650" letter-spacing="1.2">RESEARCH WORKFLOW</text>
+
+    <g id="node-code" transform="translate(28 66)">
+      <rect width="108" height="56" rx="13" fill="#8B7CFF" fill-opacity="0.18" stroke="#A99FFF" stroke-opacity="0.75"/>
+      <path d="M22 23l-8 5 8 5M38 23l8 5-8 5M33 18l-6 20" fill="none" stroke="#C9C4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="58" y="33" fill="#F4F2FF" font-size="13" font-weight="650">CODE</text>
+    </g>
+
+    <path d="M145 94H181" fill="none" stroke="#A9B9D8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M176 89l6 5-6 5" fill="none" stroke="#A9B9D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g id="node-skill" transform="translate(190 66)">
+      <rect width="132" height="56" rx="13" fill="#4FD1C5" fill-opacity="0.16" stroke="#68E0D4" stroke-opacity="0.72"/>
+      <circle cx="27" cy="28" r="10" fill="none" stroke="#8DE9E0" stroke-width="2"/>
+      <path d="M27 13v5M27 38v5M12 28h5M37 28h5M17 18l4 4M33 34l4 4M37 18l-4 4M21 34l-4 4" stroke="#8DE9E0" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="49" y="33" fill="#E9FFFC" font-size="13" font-weight="650">SKILL</text>
+    </g>
+
+    <path d="M331 94H366" fill="none" stroke="#A9B9D8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M361 89l6 5-6 5" fill="none" stroke="#A9B9D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g id="node-output" transform="translate(372 73)">
+      <rect width="18" height="42" rx="5" fill="#F4B860" fill-opacity="0.22" stroke="#FFD083"/>
+      <path d="M5 11h8M5 18h8M5 25h6" stroke="#FFE0A8" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+
+    <g id="figure-preview" transform="translate(28 149)">
+      <rect width="362" height="74" rx="14" fill="#07101F" fill-opacity="0.42" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <rect x="17" y="17" width="61" height="40" rx="8" fill="#8B7CFF" fill-opacity="0.17" stroke="#8B7CFF" stroke-opacity="0.65"/>
+      <rect x="151" y="17" width="61" height="40" rx="8" fill="#4FD1C5" fill-opacity="0.15" stroke="#4FD1C5" stroke-opacity="0.65"/>
+      <rect x="284" y="17" width="61" height="40" rx="8" fill="#4F7CAC" fill-opacity="0.18" stroke="#79A8D8" stroke-opacity="0.7"/>
+      <path d="M82 37h61M216 37h60" stroke="#AFC0DF" stroke-width="2" stroke-linecap="round"/>
+      <path d="M137 32l6 5-6 5M270 32l6 5-6 5" fill="none" stroke="#AFC0DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="47" cy="37" r="6" fill="#A99FFF"/>
+      <path d="M171 29h21M171 37h21M171 45h14" stroke="#8DE9E0" stroke-width="2" stroke-linecap="round"/>
+      <path d="M302 45l8-10 7 6 11-14" fill="none" stroke="#9DC7F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="27.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+</svg>
